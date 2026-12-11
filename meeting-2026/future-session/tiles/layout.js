@@ -1,0 +1,1 @@
+window.POSTER = {"width": 23286, "height": 16020, "tileSize": 512, "rows": [{"label": "Problems", "y": 200, "h": 5100}, {"label": "Help requests", "y": 5460, "h": 5100}, {"label": "Future visions", "y": 10720, "h": 5100}]};

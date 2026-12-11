@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Future session output · SMN meeting 2026</title>
+    <meta name="description"
+          content="All sticky notes and group whiteboards from the future session of the first in-person SMN meeting, 8 December 2026, as a zoomable board."/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../../files/smn_logo_boreal.png">
+    <link rel="apple-touch-icon" href="../../files/smn_logo_boreal.png">
+
+    <script src="../theme-init.js"></script>
+
+    <link rel="stylesheet" href="../../styles.css"/>
+    <link rel="stylesheet" href="../meeting.css"/>
+    <link rel="stylesheet" href="future-session.css"/>
+</head>
+
+<body class="subpage">
+<header class="sub-header">
+    <div class="container sub-header-inner">
+        <a class="sub-brand" href="../../" aria-label="Swedish Metabarcoding Network home">
+            <img src="../../files/smn_logo_boreal.png" alt="">
+            <span>Swedish Metabarcoding Network</span>
+        </a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+            <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+    </div>
+</header>
+
+<main class="container meeting-page">
+    <a class="back-link" href="../">← Back to the meeting page</a>
+
+    <section class="meeting-title">
+        <span class="announce-kicker">SMN meeting · 8 December 2026 · Raw output</span>
+        <h1>Glimpse into the future session</h1>
+        <p class="lead">
+            What holds you back, where do you need help, and where should SMN go next?
+            Here is everything the participants put on the walls, exactly as written on the day.
+        </p>
+        <ul class="key-facts">
+            <li><strong>130</strong><span>individual sticky notes</span></li>
+            <li><strong>21</strong><span>group points on the whiteboards</span></li>
+        </ul>
+    </section>
+
+    <section class="info-card board-card" aria-labelledby="board-heading">
+        <div class="board-head">
+            <h2 id="board-heading">The board</h2>
+            <div class="board-jump" role="group" aria-label="Jump to a category">
+                <button type="button" class="chip" data-row="-1">Whole board</button>
+                <button type="button" class="chip chip-problem" data-row="0">Problems</button>
+                <button type="button" class="chip chip-help" data-row="1">Help requests</button>
+                <button type="button" class="chip chip-vision" data-row="2">Future visions</button>
+            </div>
+        </div>
+        <div id="board" class="board-viewer" aria-label="Zoomable board with all sticky notes and group whiteboards"></div>
+        <p class="field-hint">Scroll or pinch to zoom, drag to move. The button in the corner opens full screen.</p>
+    </section>
+
+    <div class="info-grid how-grid">
+        <section class="info-card">
+            <h2>How it worked</h2>
+            <ol class="how-steps">
+                <li><strong>Think.</strong> Alone, one point per sticky note:
+                    <span class="dot dot-problem"></span>pink = problem,
+                    <span class="dot dot-help"></span>blue = help request,
+                    <span class="dot dot-vision"></span>yellow = future vision.</li>
+                <li><strong>Pair.</strong> In random groups of five, people agreed on their three main points.</li>
+                <li><strong>Share.</strong> Each group presented its points, which we wrote on the whiteboards. "+1" means another group raised the same point.</li>
+                <li><strong>Vote.</strong> Everyone placed one magnet on the group point they supported most.</li>
+            </ol>
+        </section>
+        <section class="info-card">
+            <h2>What happens next</h2>
+            <p>This page shows the raw material. We are now going through every note and will turn it into a roadmap for SMN together with the panel. The roadmap will follow on our main page.</p>
+            <p>Results from the best-practice sessions on field sampling will be added to the meeting page as well.</p>        </section>
+    </div>
+
+    <p class="contact-line">Thoughts on the output? Write to <a class="text-link" href="mailto:smn-members@lists.uu.se">smn-members@lists.uu.se</a>.
+        SMN is funded by SciLifeLab Research Data Community Project Funding.</p>
+</main>
+
+<footer class="sub-footer">
+    <div class="container">
+        <a class="text-link" href="../../">metabarcoding.se</a> · Swedish Metabarcoding Network
+    </div>
+</footer>
+
+<script src="../meeting.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
+<script src="tiles/layout.js"></script>
+<script src="future-session.js"></script>
+</body>
+</html>
