@@ -1436,6 +1436,10 @@ section[id],
 .event-programme-body h4{ margin: 12px 0 4px; font-size: 15px; }
 .event-programme-body ul{ margin: 0 0 10px; padding-left: 20px; color: var(--muted); }
 .event-programme-body li{ margin-bottom: 2px; }
+.event-programme-body .programme-links{ display: block; font-size: 14px; margin: 1px 0 6px; }
+.event-programme-body li a{ color: var(--accent); font-weight: 600; }
+.event-programme-body .programme-links a{ color: var(--accent, #2F7D32); font-weight: 600; }
+.event-programme-body .programme-hint{ font-style: italic; color: var(--muted); }
 .event-programme-note{ margin: 0 0 2px !important; font-style: italic; font-size: 14px; }
 
 /* ---------- Opportunities ---------- */
