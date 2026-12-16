@@ -1067,7 +1067,7 @@ section[id],
 
 /* Roadmap graphic under "Our goals" */
 .roadmap-intro{ max-width: 860px; margin: 0 0 18px; }
-.roadmap-figure{ margin: 0; }
+.roadmap-figure{ margin: 0; max-width: 820px; }
 .roadmap-figure img{ display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow-soft); background: #F3F8F1; }
 .roadmap-figure figcaption{ margin-top: 10px; font-size: 14px; color: var(--muted, inherit); }
 
