@@ -19,7 +19,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="files/smn_logo_boreal.png">
     <link rel="apple-touch-icon" href="files/smn_logo_boreal.png">
 
-    <link rel="stylesheet" href="styles.css?v=2026-12-11c"/>
+    <link rel="stylesheet" href="styles.css?v=2026-12-16a"/>
 </head>
 
 <body>
@@ -51,6 +51,7 @@
                 <div class="nav-dropdown" id="navAbout">
                     <a class="nav-sublink" href="#mission">Our mission</a>
                     <a class="nav-sublink" href="#about">About our network</a>
+                    <a class="nav-sublink" href="#roadmap">Our roadmap</a>
                     <a class="nav-sublink" href="#metabarcoding">What is metabarcoding?</a>
                 </div>
             </div>
@@ -112,6 +113,7 @@
         <span class="side-nav-topic">About us</span>
         <a class="side-nav-link" href="#mission"><span>Our mission</span></a>
         <a class="side-nav-link" href="#about"><span>About our network</span></a>
+        <a class="side-nav-link" href="#roadmap"><span>Our roadmap</span></a>
         <a class="side-nav-link" href="#metabarcoding"><span>What is metabarcoding?</span></a>
     </div>
     <div class="side-nav-group" data-group="data">
@@ -217,19 +219,31 @@
 
     <!-- ===================== ABOUT US ===================== -->
 
-    <!-- ANNOUNCEMENT BANNER: first in-person meeting (remove after 9 Dec 2026) -->
+    <!-- NEWS BANNER: most recent news (group photo of the first member meeting, Dec 2026) -->
     <div class="container">
-        <aside class="announce-banner reveal" aria-label="Upcoming event">
-            <span class="announce-kicker">Registration closed</span>
-            <div class="announce-text">
-                <p><strong>Our first in-person meeting &amp; hands-on workshop</strong> · 8–9 December 2026 · Uppsala</p>
-                <ul class="announce-facts">
-                    <li>Free of charge, incl. lunches &amp; dinner</li>
-                    <li><strong>60 participants</strong> registered</li>
-                    <li>The meeting is fully booked</li>
-                </ul>
+        <aside class="announce-banner news-banner reveal" aria-label="Most recent news">
+            <a class="news-photo" href="#event-smn-meeting-2026-12">
+                <img src="files/Events/2026-12_SMN_meeting/SMN2026_group_photo.jpg"
+                     alt="Group photo of the participants of the first SMN member meeting in Uppsala, December 2026"
+                     width="1600" height="650" loading="lazy">
+            </a>
+            <div class="news-body">
+                <span class="announce-kicker">Most recent news</span>
+                <div class="announce-text">
+                    <p><strong>Our first in-person meeting</strong> · 8–9 December 2026 · Uppsala</p>
+                    <p class="news-lead">60 people from across Sweden came together to share experience, discuss where SMN should go next and work hands-on with data. Thank you all for coming!</p>
+                    <ul class="announce-facts">
+                        <li><strong>60 participants</strong></li>
+                        <li>6 talks</li>
+                        <li>1 hands-on workshop</li>
+                        <li>Roadmap for 2027</li>
+                    </ul>
+                </div>
+                <div class="news-actions">
+                    <a class="btn btn-primary" href="#roadmap">See our roadmap</a>
+                    <a class="btn btn-secondary" href="#event-smn-meeting-2026-12">Slides &amp; outputs</a>
+                </div>
             </div>
-            <a class="btn btn-primary" href="meeting-2026/">More information</a>
         </aside>
     </div>
 
@@ -264,6 +278,21 @@
                     <span class="goal-link">Why upload your data? →</span>
                 </a>
             </div>
+
+            <h3 class="subsection-title reveal" id="roadmap">Our roadmap</h3>
+            <p class="roadmap-intro reveal">
+                Our roadmap for 2027 is based on what members told us at our first in-person meeting in December 2026:
+                one shared exchange forum, an overview of sampling substrates and protocols, training, and mobilising existing eDNA data.
+                Dates are indicative and we will update the roadmap as we go.
+            </p>
+            <figure class="roadmap-figure reveal">
+                <a href="files/Roadmap/SMN_Timeline_Roadmap_2027.png" target="_blank" rel="noopener noreferrer">
+                    <img src="files/Roadmap/SMN_Timeline_Roadmap_2027.png"
+                         alt="SMN timeline from October 2025 and roadmap for 2027: community and communication, protocols and best practice, training and data, and ongoing funding"
+                         width="3840" height="2160" loading="lazy">
+                </a>
+                <figcaption>Click the graphic to open it in full size · <a href="meeting-2026/future-session/">See the member input behind it</a></figcaption>
+            </figure>
         </div>
     </section>
 
@@ -564,7 +593,7 @@
                                 <h4>Tuesday 8 December</h4>
                                 <ul>
                                     <li><strong>12:00</strong> Arrival and lunch</li>
-                                    <li><strong>13:00</strong> Opening talks: SMN, <a href="https://nbis.se/" target="_blank" rel="noopener noreferrer">NBIS</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_NGI_Sequencing_Tellgren-Roth.pdf" target="_blank" rel="noopener noreferrer">NGI</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_Planetary_Biology_FieldScribe_Vinnere-Pettersson.pdf" target="_blank" rel="noopener noreferrer">Planetary Biology</a>, SBDI, <a href="files/Events/2026-12_SMN_meeting/SMN2026_GBIF_Metabarcoding_Froslev.pdf" target="_blank" rel="noopener noreferrer">GBIF</a> and the Finnish eDNA network
+                                    <li><strong>13:00</strong> Opening talks: <a href="files/Events/2026-12_SMN_meeting/SMN2026_SMN_Opening_Talk.pdf" target="_blank" rel="noopener noreferrer">SMN</a>, <a href="https://nbis.se/" target="_blank" rel="noopener noreferrer">NBIS</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_NGI_Sequencing_Tellgren-Roth.pdf" target="_blank" rel="noopener noreferrer">NGI</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_Planetary_Biology_FieldScribe_Vinnere-Pettersson.pdf" target="_blank" rel="noopener noreferrer">Planetary Biology</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_SBDI_Intro.pdf" target="_blank" rel="noopener noreferrer">SBDI</a>, <a href="files/Events/2026-12_SMN_meeting/SMN2026_GBIF_Metabarcoding_Froslev.pdf" target="_blank" rel="noopener noreferrer">GBIF</a> and the Finnish eDNA network
                                         <span class="programme-links programme-hint">Click a linked name to open the slides (NBIS: their website)</span></li>
                                     <li><strong>14:00</strong> Parallel best-practice sessions on field sampling: soil, water, other substrates
                                         <span class="programme-links">Summaries coming soon</span></li>
@@ -1009,6 +1038,14 @@
                     <a class="btn btn-primary" href="https://www.gbif.org/news/6DchNRkO4YWxR4pMVF776E/gbif-seeks-contractor-for-molecular-otu-clustering-and-target-gene-classification-services" target="_blank" rel="noopener noreferrer">Read the announcement</a>
                 </article>
                 -->
+
+                <article class="opportunity-card reveal" id="opportunity-nnf-sensors">
+                    <span class="opportunity-kicker">Call for proposals</span>
+                    <h3>Novo Nordisk Foundation: Sensors for Measuring Agricultural Microbiome Dynamics</h3>
+                    <p>New open call for technologies that measure microbial activity, interactions and functions in agricultural ecosystems in real time and in situ. Total budget up to DKK 100 million, up to DKK 25 million per project. Open to European collaborations with at least one Danish co-applicant.</p>
+                    <p><strong>Deadline: 24 July 2027</strong></p>
+                    <a class="btn btn-primary" href="https://novonordiskfonden.dk/en/grant/sensors-for-measuring-agricultural-microbiome-dynamics" target="_blank" rel="noopener noreferrer">Read the call</a>
+                </article>
 
                 <article class="opportunity-card reveal">
                     <span class="opportunity-kicker">Share with the network</span>
